@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "repository": "makaveli60629/Rubensite",
   "publicUrl": "https://makaveli60629.github.io/Rubensite/",
   "brand": {
@@ -11,7 +11,9 @@
       "#f8f3e8"
     ],
     "logo": "source/brand.svg",
-    "status": "User-approved design direction; original business-card artwork not independently verified; broker approval pending"
+    "status": "Official project logo selected by user; brokerage owner approval not independently verified",
+    "slogan": "Call Ruben.",
+    "marketingName": "Realtor Ruben (subject to trademark membership verification)"
   },
   "pages": [
     "index.html",
