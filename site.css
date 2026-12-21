@@ -180,3 +180,6 @@ footer .brandmark{width:190px;min-width:190px;background:transparent;padding:0}
 
 /* Single prominent brokerage line beneath CRG */
 header .brand .brokerage-tag{font-size:clamp(.9rem,1.3vw,1.22rem);letter-spacing:.045em;margin:2px 0 6px;text-align:center;color:#fff2d5} @media(max-width:600px){header .brand .brokerage-tag{font-size:clamp(.7rem,3vw,.95rem);letter-spacing:.025em}}
+
+/* 2.5 compact single-line header identity */
+header .brand{gap:2px;padding:6px 0;min-width:0}header .brandmark{width:180px;min-width:0;height:78px;object-fit:contain}header .brand .brokerage-tag{margin:0;font-size:1rem;letter-spacing:.025em;line-height:1.2}header .brand .header-tag{margin:0;font-size:1rem;line-height:1.15}.hero header nav,.about header nav{min-height:116px}@media(max-width:600px){.hero header nav,.about header nav{min-height:108px;gap:8px}header .brandmark{width:clamp(125px,42vw,175px);height:65px}header .brand .brokerage-tag{font-size:clamp(.65rem,2.9vw,.85rem);letter-spacing:0}header .brand .header-tag{font-size:.9rem}header #menu{width:36px}header nav .btn{width:38px;min-height:38px}}
