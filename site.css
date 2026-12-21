@@ -177,3 +177,6 @@ footer .brandmark{width:190px;min-width:190px;background:transparent;padding:0}
 
 /* 2.4 centered brokerage identity */
 .brokerage-tag{display:block;text-align:center;font:700 clamp(.78rem,1.25vw,1.1rem)/1.3 system-ui,sans-serif;letter-spacing:.065em;color:#fff2d5;margin:4px 0 8px;white-space:nowrap}header .brand .header-tag{margin:0;font-size:1.15rem}.hero .pitch{text-align:center}.hero .pitch .lead{margin-inline:auto}.hero .pitch .actions{justify-content:center;margin-inline:auto}.hero .pitch:after{opacity:.4}.bio-copy{text-align:center}.bio-copy>p,.bio .lead{margin-inline:auto}.bio .actions{justify-content:center;margin-inline:auto}.client-story{text-align:center}.client-story figure{margin-inline:auto}.socials{justify-content:center}@media(max-width:600px){.brokerage-tag{font-size:.72rem;letter-spacing:.035em}header .brand .header-tag{font-size:.95rem}.hero header nav,.about header nav{min-height:150px}}
+
+/* Single prominent brokerage line beneath CRG */
+header .brand .brokerage-tag{font-size:clamp(.9rem,1.3vw,1.22rem);letter-spacing:.045em;margin:2px 0 6px;text-align:center;color:#fff2d5} @media(max-width:600px){header .brand .brokerage-tag{font-size:clamp(.7rem,3vw,.95rem);letter-spacing:.025em}}
