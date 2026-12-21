@@ -192,13 +192,16 @@ footer{background:radial-gradient(ellipse at top,#304238,#17251f 72%);border-top
 
 /* Sitewide metallic gold treatment */
 @keyframes crg-gold-sweep{0%{background-position:150% 50%}78%,100%{background-position:-50% 50%}}
-header .brand .header-tag,header .brand .brokerage-tag,.hero h1 em,.hero .pitch .label,.call-ruben,.client-story .label,.client-story figcaption,#contact .label,footer .brand>span,footer .legal p:first-child,footer .qr-small small,.portrait-reserve strong,.portrait-reserve small{background-image:linear-gradient(110deg,#c5a66b 0%,#e6c991 34%,#fffef4 47%,#fff5bd 52%,#e6c991 65%,#c5a66b 100%);background-size:250% 100%;background-position:150% 50%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:crg-gold-sweep 5.5s linear infinite}
-.hero .actions .btn:first-child{background-image:linear-gradient(110deg,#c5a66b 0%,#e6c991 35%,#fff5cf 50%,#e6c991 65%,#c5a66b 100%);background-size:250% 100%;animation:crg-gold-sweep 5.5s linear infinite}
-header .socials a,footer .socials a,.socials .pending-social,.contact-list svg,.portrait-reserve svg{animation:crg-gold-icon 5.5s ease-in-out infinite}
+header .brand .header-tag,header .brand .brokerage-tag,.hero h1 em,.hero .pitch .label,.call-ruben,.client-story .label,.client-story figcaption,#contact .label,footer .brand>span,footer .legal p:first-child,footer .qr-small small,.portrait-reserve strong,.portrait-reserve small{background-image:linear-gradient(110deg,#c5a66b 0%,#e6c991 34%,#fffef4 47%,#fff5bd 52%,#e6c991 65%,#c5a66b 100%);background-size:250% 100%;background-position:150% 50%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:crg-gold-sweep 3s linear infinite}
+.hero .actions .btn:first-child{background-image:linear-gradient(110deg,#c5a66b 0%,#e6c991 35%,#fff5cf 50%,#e6c991 65%,#c5a66b 100%);background-size:250% 100%;animation:crg-gold-sweep 3s linear infinite}
+header .socials a,footer .socials a,.socials .pending-social,.contact-list svg,.portrait-reserve svg{animation:crg-gold-icon 3s ease-in-out infinite}
 @keyframes crg-gold-icon{0%,100%{color:#d8bb80;filter:none}45%,55%{color:#fff8d8;filter:drop-shadow(0 0 5px #e6c991)}}
-header nav .btn,footer .qr-small img,.portrait-reserve{animation:crg-gold-border 5.5s ease-in-out infinite}
+header nav .btn,footer .qr-small img,.portrait-reserve{animation:crg-gold-border 3s ease-in-out infinite}
 @keyframes crg-gold-border{0%,100%{border-color:#c5a66b}50%{border-color:#fff5cf;box-shadow:0 0 10px #e6c99144}}
 @media(prefers-reduced-motion:reduce){header .brand .header-tag,header .brand .brokerage-tag,.hero h1 em,.hero .pitch .label,.call-ruben,.client-story .label,.client-story figcaption,#contact .label,footer .brand>span,footer .legal p:first-child,footer .qr-small small,.portrait-reserve strong,.portrait-reserve small{-webkit-text-fill-color:currentColor;background-image:none;animation:none}.hero .actions .btn:first-child,header .socials a,footer .socials a,.socials .pending-social,.contact-list svg,.portrait-reserve svg,header nav .btn,footer .qr-small img,.portrait-reserve{animation:none}}
 
 /* Black and gold signature header */
 .hero header,.about header{background:#080808;border-bottom:1px solid #c5a66b;backdrop-filter:none;-webkit-backdrop-filter:none}header .navlinks.open{background:#080808f9;border-bottom:1px solid #c5a66b}header .brandmark{filter:drop-shadow(0 0 8px #d8bb8038)}
+
+/* Unified signature header and footer */
+.hero header,.about header,footer{background:radial-gradient(ellipse at top,#304238,#17251f 72%)}header .navlinks.open{background:#17251f}header .brandmark{filter:drop-shadow(0 0 9px #d8bb8055)}
