@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "repository": "makaveli60629/Rubensite",
   "publicUrl": "https://makaveli60629.github.io/Rubensite/",
   "brand": {
@@ -37,5 +37,8 @@
     "Authorized MLS integration",
     "Live visual QA"
   ],
-  "privacy": "Public repository; never store credentials or private client records."
+  "privacy": "Public repository; never store credentials or private client records.",
+  "presentation": {
+    "header": "Transparent glass overlay, larger official roof logo, quoted Call Ruben tagline, subtle architectural line and entrance animations, reduced-motion support"
+  }
 }
