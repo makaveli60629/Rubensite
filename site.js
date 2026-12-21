@@ -5,7 +5,7 @@ document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);menu.focus()}})
 
 const share=el('share')
-const siteURL='https://chicagoland-realty-ruben.foamydhole16.chatgpt.site/'
+const siteURL='https://makaveli60629.github.io/Rubensite/'
 for(const button of document.querySelectorAll('[data-qr]')){
   button.onclick=()=>{
     el('result').textContent=''
