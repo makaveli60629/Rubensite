@@ -1,0 +1,39 @@
+{
+  "version": "2.0",
+  "repository": "makaveli60629/Rubensite",
+  "publicUrl": "https://makaveli60629.github.io/Rubensite/",
+  "brand": {
+    "name": "Chicagoland Realty Group",
+    "representative": "Ruben Rodriguez",
+    "palette": [
+      "#17251f",
+      "#c5a66b",
+      "#f8f3e8"
+    ],
+    "logo": "source/brand.svg",
+    "status": "User-approved design direction; original business-card artwork not independently verified; broker approval pending"
+  },
+  "pages": [
+    "index.html",
+    "about.html",
+    "404.html"
+  ],
+  "assets": [
+    "site.css",
+    "site.js",
+    "stoop.webp",
+    "ruben-qr.svg"
+  ],
+  "testimonial": {
+    "attribution": "Ronald C.",
+    "status": "User supplied and approved direction"
+  },
+  "pending": [
+    "Verify official brokerage branding and advertising disclosures",
+    "Verify QR destination",
+    "Custom domain",
+    "Authorized MLS integration",
+    "Live visual QA"
+  ],
+  "privacy": "Public repository; never store credentials or private client records."
+}
