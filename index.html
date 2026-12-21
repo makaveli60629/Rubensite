@@ -76,13 +76,18 @@
 <a href="https://www.linkedin.com/in/ruben-rodriguez-3b86069/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#li"/></svg>Ruben on LinkedIn</a>
 <a download="Ruben-Rodriguez.vcf" href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3ARodriguez%3BRuben%3B%3B%3B%0D%0AFN%3ARuben%20Rodriguez%0D%0AORG%3AChicagoland%20Realty%20Group%0D%0ATEL%3BTYPE%3DWORK%2CVOICE%3A%2B17734071200%0D%0AEMAIL%3BTYPE%3DWORK%3Arealtorruben%40gmail.com%0D%0AURL%3Ahttps%3A%2F%2Fmakaveli60629.github.io%2FRubensite%2F%0D%0AURL%3Ahttps%3A%2F%2Fwww.instagram.com%2Frealtorruben%2F%0D%0AEND%3AVCARD%0D%0A"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="9" cy="10" r="2.5"/><path d="M5 17c0-5 8-5 8 0m2-8h4m-4 4h3"/></svg>Save Ruben’s contact</a>
 </div></div>
-<form id="draft">
-<label>I'm interested in<select id="topic"><option>Buying a home</option><option>Selling a home</option><option>Luxury homes</option><option>Estate sales</option><option>Foreclosures</option><option>Short sales</option><option>Probate</option><option>Another question</option></select></label>
-<label>Area (optional)<input id="area" placeholder="Neighborhood or suburb" maxlength="80"></label>
-<label class="wide">Your question<textarea id="message" placeholder="What would you like to discuss with Ruben?" maxlength="700" required></textarea></label>
-<p class="wide">Review and send in your email app. Please leave out sensitive financial or legal details.</p>
-<button class="btn wide" type="submit"><svg aria-hidden="true"><use href="#mail"/></svg>Open email draft</button>
-<p class="wide" id="hint" role="status" hidden>If your email app didn’t open, copy your question and email realtorruben@gmail.com directly.</p>
+<form id="draft" action="https://formsubmit.co/ajax/realtorruben@gmail.com" method="post">
+<label>Full name<input name="name" autocomplete="name" required maxlength="100"></label>
+<label>Email address<input name="email" type="email" autocomplete="email" required></label>
+<label>Phone (optional)<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+<input type="hidden" name="_subject" value="New Chicagoland Realty Group website inquiry">
+<div hidden><input name="_honey" tabindex="-1" autocomplete="off"></div>
+<label>I'm interested in<select id="topic" name="topic"><option>Buying a home</option><option>Selling a home</option><option>Luxury homes</option><option>Estate sales</option><option>Foreclosures</option><option>Short sales</option><option>Probate</option><option>Another question</option></select></label>
+<label>Area (optional)<input id="area" name="area" placeholder="Neighborhood or suburb" maxlength="80"></label>
+<label class="wide">Your question<textarea id="message" name="message" placeholder="What would you like to discuss with Ruben?" maxlength="700" required></textarea></label>
+<p class="wide">Your inquiry will be sent to Ruben using FormSubmit, a third-party email delivery service. Please leave out sensitive financial or legal details.</p>
+<button class="btn wide" type="submit"><svg aria-hidden="true"><use href="#mail"/></svg>Send Message</button>
+<p class="wide" id="hint" role="status" hidden></p>
 </form>
 </div></section>
 </main>
@@ -122,15 +127,18 @@ if(el('info').getBoundingClientRect().top>innerHeight-100)el('info').scrollIntoV
 })
 el('ask').onclick=()=>el('topic').value=choices.find(b=>b.getAttribute('aria-pressed')==='true').textContent
 el('message').oninput=()=>el('message').setCustomValidity('')
-el('draft').onsubmit=e=>{
-e.preventDefault()
-const input=el('message')
-if (!input.value.trim()) { input.setCustomValidity('Please enter your question.'); input.reportValidity(); return }
-const area=el('area').value.trim()
-const subject='Chicagoland inquiry – '+el('topic').value
-const body='Hi Ruben,\n\n'+(area?'Area: '+area+'\n\n':'')+el('message').value.trim()
-el('hint').hidden=false
-location.href='mailto:realtorruben@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)
+el('draft').onsubmit=async e=>{
+e.preventDefault();
+const form=e.currentTarget, input=el('message'), hint=el('hint'), button=form.querySelector('button[type="submit"]');
+if(!input.value.trim()){input.setCustomValidity('Please enter your question.');input.reportValidity();return;}
+button.disabled=true;hint.hidden=false;hint.textContent='Sending your message…';
+try {
+ const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+ const result=await response.json();
+ if(!response.ok || String(result.success)!=='true' || /activat|confirm/i.test(String(result.message))) throw new Error('Delivery unavailable');
+ hint.textContent='Thank you! Your message was submitted for delivery to Ruben.';form.reset();
+} catch(error){hint.textContent='Your message could not be confirmed. Please try again or call Ruben at 773-407-1200.';}
+finally{button.disabled=false;}
 }
 </script>
 </body></html>
